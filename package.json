@@ -1,0 +1,24 @@
+{
+  "name": "la-fabrica-de-prompts",
+  "version": "2.0.0",
+  "description": "Herramienta interactiva para generar prompts creativos para IA",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "prompts",
+    "ai",
+    "artificial-intelligence",
+    "creative",
+    "generator",
+    "chatgpt",
+    "dalle",
+    "midjourney",
+    "stable-diffusion"
+  ],
+  "author": "Patricia Ceriani",
+  "license": "MIT",
+  "homepage": "https://sites.google.com/view/informaticautil/página-principal"
+}

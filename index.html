@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Fábrica de Prompts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@400;600;700&family=Recursive:wght@300;400;500;600;700&family=Courier+Prime:wght@400;700&family=Fira+Code:wght@300;400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&family=Genos:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <img src="assets/logo.png" alt="La Fábrica de Prompts - Logo" class="logo-image">
+                    </div>
+                    <div class="title-section">
+                        <h1>La Fábrica de Prompts</h1>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="prompt-generator">
+                <h2>Selecciona una opción de cada categoría para crear tu prompt</h2>
+                
+                <div class="select-option-container">
+                    <form id="promptForm" class="form-grid">
+                        <div class="form-group">
+                            <div class="select-wrapper">
+                                <i class="fa-solid fa-user select-icon"></i>
+                                <select id="elemento" name="elemento" required>
+                                <option value="">Protagonista</option>
+                            <option value="unicornio en patines">Unicornio en patines</option>
+                            <option value="pulpo con sombrero">Pulpo con sombrero</option>
+                            <option value="dinosaurio de juguete">Dinosaurio de juguete</option>
+                            <option value="abuela gamer">Abuela gamer</option>
+                            <option value="gato detective">Gato detective</option>
+                            <option value="astronauta anticuado">Astronauta anticuado</option>
+                            <option value="rana con moño">Rana con moño</option>
+                            <option value="robot miedoso">Robot miedoso</option>
+                            <option value="fantasma surfero">Fantasma surfero</option>
+                                <option value="planta carnívora amable">Planta carnívora amable</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-forward select-icon"></i>
+                            <select id="accion" name="accion" required>
+                                <option value="">Acción</option>
+                            <option value="pintando murales luminosos">Pintando murales luminosos</option>
+                            <option value="persiguiendo mariposas robóticas">Persiguiendo mariposas robóticas</option>
+                            <option value="tomando té con pingüinos">Tomando té con pingüinos</option>
+                            <option value="haciendo malabares con planetas">Haciendo malabares con planetas</option>
+                            <option value="bailando bajo una lluvia de confeti">Bailando bajo una lluvia de confeti</option>
+                            <option value="jugando ajedrez con un dragón">Jugando ajedrez con un dragón</option>
+                            <option value="escribiendo mensajes en el aire">Escribiendo mensajes en el aire</option>
+                            <option value="atravesando portales mágicos">Atravesando portales mágicos</option>
+                            <option value="dirigiendo una orquesta de gatos">Dirigiendo una orquesta de gatos</option>
+                                <option value="sacándose selfies con extraterrestres">Sacándose selfies con extraterrestres</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-mountain-sun select-icon"></i>
+                            <select id="escenario" name="escenario" required>
+                                <option value="">Escenario</option>
+                            <option value="un desierto con cactus musicales">Desierto con cactus musicales</option>
+                            <option value="un parque de diversiones abandonado">Parque de diversiones abandonado</option>
+                            <option value="un jardín de hongos gigantes">Jardín de hongos gigantes</option>
+                            <option value="una estación de tren mágica">Estación de tren mágica</option>
+                            <option value="una feria medieval futurista">Feria medieval futurista</option>
+                            <option value="un bosque encantado al amanecer">Bosque encantado al amanecer</option>
+                            <option value="durante una tormenta mágica">Durante una tormenta mágica</option>
+                            <option value="un carnaval flotante sobre el mar">Carnaval flotante sobre el mar</option>
+                            <option value="una biblioteca infinita">Biblioteca infinita</option>
+                            <option value="un pueblo donde el tiempo está detenido">Pueblo donde el tiempo está detenido</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-spa select-icon"></i>
+                            <select id="elementos" name="elementos" required>
+                                <option value="">Complementos</option>
+                            <option value="con mariposas volando alrededor">Con mariposas volando alrededor</option>
+                            <option value="con vehículos voladores">Con vehículos voladores</option>
+                            <option value="con cables y luces parpadeantes">Con cables y luces parpadeantes</option>
+                            <option value="con plantas que emiten luz">Con plantas que emiten luz</option>
+                            <option value="con ruinas de edificios y vehículos oxidados">Con ruinas de edificios y vehículos oxidados</option>
+                            <option value="con peces de colores">Con peces de colores</option>
+                            <option value="con ventanas grandes y paneles solares">Con ventanas grandes y paneles solares</option>
+                            <option value="con criaturas bioluminiscentes y corales extraños">Con criaturas bioluminiscentes y corales extraños</option>
+                            <option value="con cascadas de luz">Con cascadas de luz</option>
+                                <option value="con plantas y flores coloridas">Con plantas y flores coloridas</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-face-smile select-icon"></i>
+                            <select id="sensacion" name="sensacion" required>
+                                <option value="">Ambiente</option>
+                            <option value="nostálgico y dulce">Nostálgico y dulce</option>
+                            <option value="tierno y absurdo">Tierno y absurdo</option>
+                            <option value="misterioso y expectante">Misterioso y expectante</option>
+                            <option value="relajado y onírico">Relajado y onírico</option>
+                            <option value="surreal y chispeante">Surreal y chispeante</option>
+                            <option value="melancólico y cálido">Melancólico y cálido</option>
+                            <option value="divertido y caótico">Divertido y caótico</option>
+                            <option value="fantástico y etéreo">Fantástico y etéreo</option>
+                            <option value="enérgico y pop">Enérgico y pop</option>
+                                <option value="épico y glorioso">Épico y glorioso</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-film select-icon"></i>
+                            <select id="composicion" name="composicion" required>
+                                <option value="">Encuadre</option>
+                            <option value="en vista cercana, primer plano">Vista cercana, primer plano</option>
+                            <option value="en visión desde arriba (plano cenital)">Visión desde arriba (plano cenital)</option>
+                            <option value="en contrapicada extrema (bajo mirando hacia arriba)">Contrapicada extrema</option>
+                            <option value="en panorámica envolvente">Panorámica envolvente</option>
+                            <option value="con ojo de pez distorsionado">Ojo de pez distorsionado</option>
+                            <option value="fragmentado como un collage">Fragmentado como un collage</option>
+                            <option value="en composición simétrica">Composición simétrica</option>
+                            <option value="con movimiento desenfocado">Movimiento desenfocado</option>
+                            <option value="sobre fondo blanco">Fondo blanco</option>
+                                <option value="desde POV de un personaje">POV de un personaje</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-droplet select-icon"></i>
+                            <select id="estilo" name="estilo" required>
+                                <option value="">Estilo visual</option>
+                            <option value="estilo fotografía hiperrealista">Fotografía hiperrealista</option>
+                            <option value="estilo graffiti urbano">Graffiti urbano</option>
+                            <option value="estilo barroco recargado">Barroco recargado</option>
+                            <option value="estilo acuarela con pinceladas suaves">Acuarela con pinceladas suaves</option>
+                            <option value="estilo cómic retro años 60">Cómic retro estilo años 60</option>
+                            <option value="estilo pixel art de videojuego clásico">Pixel art de videojuego clásico</option>
+                            <option value="estilo ilustración futurista cyberpunk">Ilustración futurista tipo cyberpunk</option>
+                            <option value="estilo arte naïf colorido y exagerado">Arte naïf colorido y exagerado</option>
+                            <option value="estilo dibujo a lápiz con sombreado manual">Dibujo a lápiz con sombreado manual</option>
+                                <option value="estilo minimalista con trazos limpios">Estilo minimalista con trazos limpios</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="select-wrapper">
+                            <i class="fa-solid fa-palette select-icon"></i>
+                            <select id="paleta" name="paleta" required>
+                                <option value="">Colores</option>
+                            <option value="acorde al estilo y clima general">Acorde al estilo y clima general</option>
+                            <option value="amarillos y naranjas cálidos">Amarillos y naranjas cálidos</option>
+                            <option value="tonos fríos verde y azul">Tonos fríos verde y azul</option>
+                            <option value="pastel arcoíris">Pastel arcoíris</option>
+                            <option value="blanco y negro">Blanco y negro</option>
+                            <option value="neón cyan y magenta">Neón cyan y magenta</option>
+                            <option value="verdes saturados y violetas">Verdes saturados y violetas</option>
+                            <option value="paleta vintage desaturada">Paleta vintage desaturada</option>
+                            <option value="azul marino y plata">Azul marino y plata</option>
+                            <option value="colores translúcidos y cristalinos">Colores translúcidos y cristalinos</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Contenedor de botones separado -->
+                <div id="buttonsContainer" class="buttons-grid">
+                    <div class="button-cell">
+                        <button type="button" id="generateBtn" class="btn-primary">
+                            <i class="fa-solid fa-star"></i>
+                            GENERAR PROMPT
+                        </button>
+                    </div>
+
+                    <div class="button-cell">
+                        <button type="button" id="copyBtn" class="btn-copy">
+                            <i class="fa-solid fa-copy"></i>
+                            COPIAR PROMPT
+                        </button>
+                    </div>
+
+                    <div class="button-cell">
+                        <button type="button" id="clearBtn" class="btn-secondary">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                            NUEVO PROMPT
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+                <div id="resultContainer" class="result-container hidden">
+                    <!-- <h3>Tu prompt generado:</h3> -->
+                    <div id="promptResult" class="prompt-result"></div>
+                    
+                    <!-- Botones que aparecen después de generar -->
+                    <div id="resultButtons" class="button-group hidden">
+                        <!-- Los botones se moverán aquí dinámicamente -->
+                    </div>
+                    
+                    <div id="copyFeedback" class="copy-feedback hidden">
+                        <i class="fas fa-check"></i>
+                        ¡PROMPT COPIADO AL PORTAPAPELES!
+                    </div>
+                </div>
+
+                <div id="errorContainer" class="error-container hidden">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>COMPLETA TODOS LOS CAMPOS PARA GENERAR EL PROMPT</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-text">Creado por Patricia Ceriani para sus cursos de Inteligencia Artificial Aplicada</p>
+                </div>
+                <div class="footer-center">
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@InformaticaUtilPato" title="YouTube" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://sites.google.com/view/informaticautil/p%C3%A1gina-principal" title="Sitio web" target="_blank">
+                            <i class="fas fa-globe"></i>
+                        </a>
+                        <a href="mailto:informaticautil.clases@gmail.com" title="Correo electrónico" target="_blank">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.instagram.com/informaticautil.clases/" title="Instagram" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <img src="assets/logo-footer.png" alt="Informática Útil" class="footer-logo">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
